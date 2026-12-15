@@ -27,13 +27,19 @@ When asked to check the queue:
 
 1. Open the [queue][queue] (open issues, oldest first). Skip titles starting
    `webform: [D7ES] Backport of` unless the maintainer asks.
-2. Add a note and an index row for each new issue.
-3. Update labels, status, and next action for changed issues.
-4. Remove closed issues from the table; keep their notes, mark them closed,
+2. For an open issue labeled `D7::needs evaluation`, check whether its fix
+   commit is in the public Webform `6.3.x` branch. Once confirmed, leave it out
+   of the active table; keep its note marked open and deferred, and list it
+   under "Queue scope and sources" with the public commit and release tag, if
+   any. A private fork commit or MR does not meet this condition. Track a
+   distinct follow-up report under its own issue ID.
+3. Add a note and an index row for each new active issue.
+4. Update labels, status, and next action for changed active issues.
+5. Remove closed issues from the table; keep their notes, mark them closed,
    and list them under "Queue scope and sources".
-5. Refresh the snapshot date, counts, category overview, and work-next
+6. Refresh the snapshot date, counts, category overview, and work-next
    summary.
-6. Report the changes in chat.
+7. Report the changes in chat.
 
 Each issue note links evidence and records:
   - Snapshot date and state

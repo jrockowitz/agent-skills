@@ -1,9 +1,10 @@
 # GitLab Webform Security Queue
 
 Browser snapshot: {YYYY-MM-DD}. The open Project-webform search returned {total}
-work items: {active} in this active tracker and {excluded} excluded D7ES backports.
-{Summary of security status counts.} Local priority is provisional, not an official
-risk assessment.
+work items: {active} active, {deferred} open D7 evaluation issues deferred after
+their fixes reached the public Webform 6.3.x branch, and {excluded} excluded D7ES
+backports. {Summary of active security status counts.} Local priority is
+provisional, not an official risk assessment.
 
 Work oldest first: begin with [{security-id}]({security-id}.md), whose next action is
 {next action}. Continue down the queue by creation date. Interrupt the order only for a
@@ -45,6 +46,8 @@ Ordered by GitLab creation time, oldest to newest.
 
 - Excluded: {security-ids} (`webform: [D7ES] Backport of …`), per maintainer
   instruction.
+- Deferred open D7 evaluation issues: {security-ids with public fix commit
+  links and release tags where available; notes retained}.
 - Closed: {security-ids with closed date; notes retained}.
 - [Open Project-webform queue, oldest first](https://git.drupalcode.org/search?group_id=183118&scope=issues&search=%22Project-webform%22&sort=created_asc&state=opened)
   and [security label definitions](https://git.drupalcode.org/groups/security/-/labels).
