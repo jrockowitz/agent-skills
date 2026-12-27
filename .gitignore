@@ -19,3 +19,7 @@ workspace*
 # directories under custom/ in this repository.
 /.agents/skills/
 /.claude/skills/
+
+# Independent repositories used to develop shared skills.
+/sandbox/
+/custom/webform
