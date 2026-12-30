@@ -23,3 +23,5 @@ workspace*
 # Independent repositories used to develop shared skills.
 /sandbox/
 /custom/webform
+/custom/webform-security
+/custom/webform-issue-maintenance

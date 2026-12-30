@@ -29,11 +29,19 @@ checkouts using `_shared` share the same working copies of these skills.
 Edit Webform skills through either path; commit their changes in the Webform
 checkout, separately from this repository.
 
+Relative compatibility links preserve paths used by existing sessions:
+`custom/webform-security` points to `webform/webform-security`, and
+`custom/webform-issue-maintenance` points to `webform/webform-issue-maintenance`.
+All three Webform links are ignored by this repository.
+
 To restore this checkout on another machine, run from `~/Sites/agent-skills`:
 
 ```bash
 mkdir -p sandbox
 git clone --branch 3649084-add-agent-skills git@git.drupalcode.org:issue/webform-3649084.git sandbox/webform
+ln -s ../sandbox/webform/skills custom/webform
+ln -s webform/webform-security custom/webform-security
+ln -s webform/webform-issue-maintenance custom/webform-issue-maintenance
 ```
 
 The `webform-issue-maintenance` skill also requires the shared
